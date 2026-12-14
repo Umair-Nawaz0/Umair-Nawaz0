@@ -1,16 +1,18 @@
-## Hi there 👋
+# Sardar Umair Nawaz Khan
 
-<!--
-**Umair-Nawaz0/Umair-Nawaz0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer building Generative AI, RAG and Agentic AI products with LangGraph, FastAPI and Next.js.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Wayfind** — contributor, live student-opportunity platform
+- **Axeom StudioOS** — solo, FastAPI/Next.js/Gemini
+- **Nextora** — AI appointment platform
+- **ML projects** — with honest leakage-fixed metrics
+
+## Stack
+
+Python, LangGraph, FastAPI, Next.js, Supabase, Docker, Gemini
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/sardar-umair-nawaz-khan/
